@@ -1,0 +1,7 @@
+apache-airflow==2.6.3
+apache-airflow-providers-amazon==6.4.0
+boto3
+pandas
+pyarrow
+pytest
+moto
