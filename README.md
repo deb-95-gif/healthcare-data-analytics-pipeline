@@ -7,4 +7,4 @@ Production-ready scaffold for a healthcare data analytics pipeline:
 - Unit tests (pytest)
 - CI workflow (GitHub Actions)
 
-**Adjust** connection IDs, S3 paths, Glue job names and Redshift SQL to match your environment.
+connection IDs, S3 paths, Glue job names and Redshift SQL.
